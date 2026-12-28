@@ -1,1 +1,5 @@
+# Release fence: never publish staging build sources or local OS metadata
+/_staging/
 .DS_Store
+._*
+*.log
